@@ -8,7 +8,7 @@ st.set_page_config(page_title="25 from 25 Quiz", page_icon="🎬")
 # Each item is a dictionary with 'title', 'aliases' (for easier guessing), and 'hint'.
 MOVIE_DATA = [
     {"title": "Before Sunset", "hint": "A walk in Paris."},
-    {"title": "Dredd", "hint": "Involves a mega-block."},
+    {"title": "Dredd", "hint": "Involves justice in a mega-block."},
     {"title": "Tangled", "hint": "A frying pan is the weapon of choice."},
     {"title": "Stardust", "hint": "A Matthew Vaughan film."},
     {"title": "City of God", "hint": "Chasing chickens."},
@@ -22,7 +22,7 @@ MOVIE_DATA = [
     {"title": "The Handmaiden", "hint": "A conman, an heiress, and a double-cross in Korea."},
     {"title": "In the Mood for Love", "hint": "Slow motion, noodle runs, and unrequited longing."},
     {"title": "Babylon", "hint": "Silent films meet sound in chaotic 1920s Hollywood."},
-    {"title": "The Fellowship of the Ring", "hint": "...and I'm coming with you."},
+    {"title": "The Fellowship of the Ring", "hint": "...and I'm coming with you.", "aliases": ["Lord of the Rings: The Fellowship of the Ring", "Lord of the Rings - The Fellowship of the Ring", "Fellowship"]},
     {"title": "Inception", "hint": "A dream within a dream within a..."},
     {"title": "Hugo", "hint": "A silent automaton."},
     {"title": "Loving Vincent", "hint": "Every frame is a hand-painted oil painting."},
@@ -143,3 +143,4 @@ if score == total:
     st.balloons()
 
     st.success("🎉 CONGRATULATIONS! You have guessed all 25 movies!")
+
