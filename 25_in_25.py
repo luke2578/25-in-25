@@ -22,7 +22,7 @@ MOVIE_DATA = [
     {"title": "The Handmaiden", "hint": "A conman, an heiress, and a double-cross in Korea."},
     {"title": "In the Mood for Love", "hint": "Slow motion, noodle runs, and unrequited longing."},
     {"title": "Babylon", "hint": "Silent films meet sound in chaotic 1920s Hollywood."},
-    {"title": "Fellowship of the Ring", "hint": "...and I'm coming with you."},
+    {"title": "The Fellowship of the Ring", "hint": "...and I'm coming with you."},
     {"title": "Inception", "hint": "A dream within a dream within a..."},
     {"title": "Hugo", "hint": "A silent automaton."},
     {"title": "Loving Vincent", "hint": "Every frame is a hand-painted oil painting."},
@@ -141,4 +141,5 @@ for i, movie in enumerate(MOVIE_DATA):
 # 4. Victory Condition
 if score == total:
     st.balloons()
+
     st.success("🎉 CONGRATULATIONS! You have guessed all 25 movies!")
